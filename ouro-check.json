@@ -1,0 +1,30 @@
+{
+  "walks": [
+    {
+      "surface": "site",
+      "flow": "find out what Drift is, set it up, and get help or read the privacy policy, including from a wrong address",
+      "seats": {
+        "a new person": "Said what Drift is, that the iPad needs no app, and how to set it up. Thought the picture's Type and Volume were in today's App Store version, so the picture now says it is 1.2 and what today's version has; the system it needs and waking the iPad were added too.",
+        "someone on a screen reader or a keyboard": "One heading per page, a named menu, a full description of the picture, Skip to content first, and a gold ring on every link in reading order.",
+        "someone with text at 200%": "At 390 and 320 wide nothing is cut off or runs off the side, and the menu wraps."
+      },
+      "copy": [
+        {
+          "where": "the home page's title",
+          "candidates": [
+            "Drift Remote",
+            "Your phone is the remote",
+            "Stay in bed."
+          ],
+          "chosen": "Stay in bed."
+        }
+      ],
+      "walked": [
+        "walks/home.png",
+        "walks/privacy.png",
+        "walks/support.png",
+        "walks/home-large-text.png"
+      ]
+    }
+  ]
+}
