@@ -1,0 +1,15 @@
+/* Drift's look: Ouro's tokens and nothing else. The app is for a dark room, so the site is dark too.
+   The column, margins, type and spacing come from /drift/ouro/. */
+:root {
+  color-scheme: dark;
+  --background: #0e1226;
+  --foreground: #fff6e8;
+  --muted: #1c1c3a;
+  --muted-foreground: #c9c3d6;
+  --primary: #ffdf9f;
+  --primary-foreground: #241a10;
+  --ring: #ffdf9f;
+  --border: #3a3560;
+  --font-sans: ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
+  --ouro-page-column: 44rem;
+}
