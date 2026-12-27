@@ -1,6 +1,6 @@
 name: Ouro check
 
-# Opens every page in site/ at every screen size, light and dark, and lists what is wrong. It runs
+# Opens every page in docs/ at every screen size, light and dark, and lists what is wrong. It runs
 # the release that .github/ouro-hx-installed.json records.
 on:
   pull_request:
@@ -17,8 +17,8 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      # mendelow.me serves site/ under this folder, and the pages' addresses start with it.
-      - run: mkdir -p _site && cp -R site _site/drift
+      # mendelow.me serves docs/ under this folder, and the pages' addresses start with it.
+      - run: mkdir -p _site && cp -R docs _site/drift
       - uses: ourostack/ouro-ui/.github/actions/check@v1.3.1367
         with:
           targets: _site

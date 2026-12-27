@@ -6,6 +6,6 @@ The website for [Drift Remote](https://mendelow.me/drift/), an app that turns th
 - Privacy: <https://mendelow.me/drift/privacy/>
 - Support: <https://mendelow.me/drift/support/>
 
-The pages are plain HTML in `site/`, built on [Ouro UI](https://ui.ouroboros.bot/docs/static-css/). `site/ouro/` holds its files, which Ouro Current updates.
+The pages are plain HTML in `docs/`, built on [Ouro UI](https://ui.ouroboros.bot/docs/static-css/). `docs/ouro/` holds its files, which Ouro Current updates.
 
-mendelow.me copies `site/` in when it builds, and looks for changes every hour. `docs/` is the old address, which GitHub Pages still serves.
+mendelow.me copies `docs/` in when it builds, and looks for changes every hour. The old addresses, `ourostack.github.io/drift/` and `ouroboros.bot/drift/`, forward there.

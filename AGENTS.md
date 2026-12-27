@@ -1,16 +1,16 @@
 # Working on this site
 
-This site is plain pages on [Ouro UI](https://ui.ouroboros.bot/docs/static-css/). Leave `site/ouro/` as it is: those are Ouro UI's files, and Ouro Current updates them.
+This site is plain pages on [Ouro UI](https://ui.ouroboros.bot/docs/static-css/). Leave `docs/ouro/` as it is: those are Ouro UI's files, and Ouro Current updates them.
 
 - Start a page by copying another. Put each part in `class="ouro-page"`; it gives the column and the side margins.
-- Set the look in `site/brand.css` with Ouro's tokens, and leave padding, widths and font sizes out of it. If a page needs something the classes don't give, add it to Ouro UI, so every site gets it.
-- Before you open a pull request, check every page from a copy at `_site/drift`, as the workflow does, and fix what it finds: `mkdir -p _site && cp -R site _site/drift && curl -fsSL https://ui.ouroboros.bot/check.sh | bash -s -- _site`.
+- Set the look in `docs/brand.css` with Ouro's tokens, and leave padding, widths and font sizes out of it. If a page needs something the classes don't give, add it to Ouro UI, so every site gets it.
+- Before you open a pull request, check every page from a copy at `_site/drift`, as the workflow does, and fix what it finds: `mkdir -p _site && cp -R docs _site/drift && curl -fsSL https://ui.ouroboros.bot/check.sh | bash -s -- _site`.
 
 ## Where it lives
 
-<https://mendelow.me/drift/>, from `site/`. [mendelow.me](https://github.com/arimendelow/mendelow.me) copies `site/` in when it builds, and looks here every hour, so a change on main is live within about an hour. Every address inside a page starts with `/drift/`. The App Store and the app link to `/drift/privacy/` and `/drift/support/`, so keep both.
+<https://mendelow.me/drift/>, from `docs/`. [mendelow.me](https://github.com/arimendelow/mendelow.me) copies `docs/` in when it builds, and looks here every hour, so a change on main is live within about an hour. Every address inside a page starts with `/drift/`. The App Store and the app link to `/drift/privacy/` and `/drift/support/`, so keep both.
 
-`docs/` is what GitHub Pages serves at the old address, <https://ourostack.github.io/drift/>, and `ouroboros.bot/drift/` forwards too. Older versions of the app and the App Store listing link there, so keep them working.
+The old addresses, `ourostack.github.io/drift/` and `ouroboros.bot/drift/`, forward there. GitHub Pages serves the first from the `forward` branch. Older versions of the app and its App Store listing link to them, so keep both working.
 
 The app's own source is [ourostack/drift-remote](https://github.com/ourostack/drift-remote). Say on these pages only what the version on the App Store does, or name the version that will.
 
