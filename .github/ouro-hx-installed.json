@@ -2,9 +2,9 @@
   "tag": "v1.3.1399",
   "tagCommit": "832a599581de3c9d1d1a425c4cc0b641d42eefda",
   "files": {
-    "docs/ouro/ouro-base.css": "3561ceb7484dcd5e779917ec18af83417a1264ff96a24b9944bb28350fe3235d",
-    "docs/ouro/ouro-fragment-focus.js": "0e033f5c7ce4c3fe7edf5b70971bf2371e44437c3caf9156560498e96f9549f6",
-    "docs/ouro/ouro-plain.css": "6a30a2470c6fb19c4f74a3f6894cbef1fdbe6712b29a8f447c0ac3aee0d65e56",
-    "docs/ouro/ouro-theme.css": "62a779f09eec7ec51b05b3f6d940ba64280494af4961e30a6e1a2afeb13e32ac"
+    "site/ouro/ouro-base.css": "3561ceb7484dcd5e779917ec18af83417a1264ff96a24b9944bb28350fe3235d",
+    "site/ouro/ouro-fragment-focus.js": "0e033f5c7ce4c3fe7edf5b70971bf2371e44437c3caf9156560498e96f9549f6",
+    "site/ouro/ouro-plain.css": "6a30a2470c6fb19c4f74a3f6894cbef1fdbe6712b29a8f447c0ac3aee0d65e56",
+    "site/ouro/ouro-theme.css": "62a779f09eec7ec51b05b3f6d940ba64280494af4961e30a6e1a2afeb13e32ac"
   }
 }
