@@ -10,9 +10,9 @@ This site is plain pages on [Ouro UI](https://ui.ouroboros.bot/docs/static-css/)
 
 <https://mendelow.me/drift/>, from `docs/`. [mendelow.me](https://github.com/arimendelow/mendelow.me) copies `docs/` in when it builds, and looks here every hour, so a change on main is live within about an hour. Every address inside a page starts with `/drift/`. The App Store and the app link to `/drift/privacy/` and `/drift/support/`, so keep both.
 
-The old addresses, `ourostack.github.io/drift/` and `ouroboros.bot/drift/`, forward there. GitHub Pages serves the first from the `forward` branch. Older versions of the app and its App Store listing link to them, so keep both working.
+The old addresses, `ourostack.github.io/drift/`, `ouroboros.bot/drift/` and `arimendelow.github.io/drift-remote-privacy/`, forward there. GitHub Pages serves the first from the `forward` branch, and the last from [arimendelow/drift-remote-privacy](https://github.com/arimendelow/drift-remote-privacy). Older versions of the app and its App Store listing link to them, so keep both working.
 
-The app's own source is [ourostack/drift-remote](https://github.com/ourostack/drift-remote). Say on these pages only what the version on the App Store does, or name the version that will.
+The app's own source is [ourostack/drift-remote](https://github.com/ourostack/drift-remote). Say on these pages only what the version on the App Store does, without naming it, so nothing needs changing when the next one ships. `/drift/privacy/earlier/` is the policy for 1.0 and 1.1; leave its words as they are.
 
 <!-- ouro-ui:bar -->
 **The bar, for people and agents alike** ([design craft](https://ui.ouroboros.bot/docs/design-craft/#the-bar)): would the people who made the Mac and the iPhone ship it? Whenever you scope or design something a person or an agent meets (a screen, a menu, a setting, a command, an action, a tool, a line of output):
